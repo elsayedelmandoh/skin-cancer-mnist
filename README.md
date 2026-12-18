@@ -9,6 +9,7 @@ This repository contains a project aimed at detecting skin cancer using the MNIS
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Contributing](#contributing)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Author](#author)
 
 ## Introduction
@@ -39,6 +40,10 @@ The dataset used in this project is the [Skin Cancer MNIST: HAM10000](https://ww
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
+
+## Kaggle Notebook
+
+The whole pipeline runs end to end on Kaggle: [Skin Lesion Classification on HAM10000: A Custom CNN Against VGG16](https://www.kaggle.com/code/elsayedelmandoh/ham10000-skin-lesion-classification-cnn-vs-vgg16).
 
 ## Author
 
