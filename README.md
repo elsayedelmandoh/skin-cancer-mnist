@@ -45,6 +45,8 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 
 The whole pipeline runs end to end on Kaggle: [Skin Lesion Classification on HAM10000: A Custom CNN Against VGG16](https://www.kaggle.com/code/elsayedelmandoh/ham10000-skin-lesion-classification-cnn-vs-vgg16).
 
+Weights & Biases: [ham10000-skin-lesion-classification-cnn-vs-vgg16](https://forge.coreweave.com/wandb/elsayedelmandoh7/ham10000-skin-lesion-classification-cnn-vs-vgg16) - the logged run.
+
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
